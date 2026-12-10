@@ -1,0 +1,10 @@
+node_modules/
+vps-watcher/config.json
+vps-watcher/seen.json
+.DS_Store
+verbesserung.md
+dev-preview.html
+test/paper.test.js
+
+# private strategy backtest — never ship
+vps-watcher/backtest-band.mjs

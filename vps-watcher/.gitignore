@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+config.json
+seen.json
+node_modules/
+watchwords.json
+tracked.json
+names.json
+tg-offset.json
+plugin.mjs
+positions.json
+trades.jsonl
+paper.mjs
